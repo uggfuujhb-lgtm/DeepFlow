@@ -1,0 +1,59 @@
+{
+ "title": "أهم أخبار اليوم",
+ "date": "الاثنين 30 نوفمبر 2026 · قبل الافتتاح",
+ "items": [
+  {
+   "tag": "الفيوتشر",
+   "tone": "up",
+   "head": "الفيوتشر طالع بعد أقوى أسبوع",
+   "body": "إس آند بي حوالي +0.5% (7,344)، وناسداك حوالي +0.9%، وداو حوالي +0.2%، مقارنة بتسوية الجمعة",
+   "impact": "ممكن يفتح فوق قمة الجمعة 7,304، بس الصعود الصبح كان أكبر وتراجع، فالحماس ممكن يخف"
+  },
+  {
+   "tag": "الكبار",
+   "tone": "up",
+   "head": "تسلا وأمازون وميتا قادوا الجمعة",
+   "body": "تسلا أغلقت 400 (+5.2%)، وأمازون 254.1 (+4.0%)، وميتا 629 (+3.1%)، وإنفيديا 150.5 (+0.8%)",
+   "impact": "لو كمّل الكبار، المؤشر ممكن يتماسك. ولو جني أرباح فيهم، ممكن يضغط على ناسداك أكثر"
+  },
+  {
+   "tag": "الفايدة",
+   "tone": "down",
+   "head": "عائد السندات طلع",
+   "body": "عائد 10 سنين أغلق الجمعة 4.94% من 4.85%، ونفط WTI حوالي 83.9 دولار",
+   "impact": "العوائد الأعلى ممكن تحدّ من صعود أسهم التقنية، خصوصاً لو كمّلت تطلع"
+  },
+  {
+   "tag": "الوظائف",
+   "tone": "event",
+   "head": "تقرير الوظائف يوم الجمعة",
+   "body": "أهم حدث هالأسبوع تقرير وظائف نوفمبر يوم الجمعة 4 ديسمبر",
+   "impact": "السوق ممكن يتحرك بحذر قبله، والحركة الكبيرة غالباً تكون يوم صدوره"
+  },
+  {
+   "tag": "سايبر مندي",
+   "tone": "event",
+   "head": "اليوم سايبر مندي",
+   "body": "أدوبي تتوقع إنه أكبر يوم تسوق أونلاين في الموسم، بأكثر من 15 مليار دولار",
+   "impact": "أسهم التجزئة وأمازون ممكن تتحرك على أي أرقام أولية تطلع"
+  },
+  {
+   "tag": "خريطة اليوم",
+   "tone": "neutral",
+   "head": "بيانات القاما متوقفة، والمحور سعري",
+   "body": "المحور 7,340، وفوقه 7,368 ثم 7,415، وتحته قمة الجمعة 7,304 ثم 7,267.5",
+   "impact": "ثبات فوق 7,340 بعد أول ساعة ممكن يكمّل الصعود، ورجوع تحت 7,304 ممكن يرجّعه لقيمة الجمعة"
+  }
+ ],
+ "sources": [
+  "https://invezz.com/ie/news/2026/11/30/nasdaq-futures-jump-300-points-5-things-to-know-before-wall-street-opens/",
+  "https://tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report",
+  "https://www.investing.com/analysis/volatile-stocks-face-fresh-tests-jobs-data-rates-and-ai-earnings-200692513",
+  "https://coincodex.com/article/96182/us-stock-futures-today-nasdaq-jumps-12-as-sp-500-builds-on-best-week-since-april-2025",
+  "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+  "Yahoo ES=F 7344.25 / NQ=F 27015.5 / YM=F 50943 at 2026-11-30 13:20 UTC vs Fri settles 7308.25 / 26765 / 50821",
+  "Yahoo daily closes Fri 27 Nov: TSLA 400.00 (prev 380.14), AMZN 254.12 (244.43), META 628.96 (609.89), NVDA 150.49 (149.30); ^TNX 4.936 (4.85); CL=F 83.87",
+  "team/out/market/2026-11-30.md",
+  "Dropped: Nvidia CEO/testimony story and Tesla-SpaceX talks (unconfirmed, conflicting with prices); Brent (sources conflict)"
+ ]
+}
