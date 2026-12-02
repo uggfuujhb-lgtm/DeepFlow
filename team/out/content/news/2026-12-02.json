@@ -1,0 +1,58 @@
+{
+ "title": "أهم أخبار اليوم",
+ "date": "الأربعاء 2 ديسمبر 2026 · قبل الافتتاح",
+ "items": [
+  {
+   "tag": "الفيوتشر",
+   "tone": "neutral",
+   "head": "فيوتشر مختلط: داو طالع وناسداك نازل",
+   "body": "إس آند بي حوالي +0.1% (7,421)، وداو حوالي +0.5%، وناسداك حوالي −0.5%، مقارنة بتسوية أمس",
+   "impact": "ممكن يفتح قريب إغلاق أمس 7,404، والضغط غالباً يكون على أسهم التقنية أكثر من الباقي"
+  },
+  {
+   "tag": "العائد",
+   "tone": "down",
+   "head": "عائد 10 سنين فوق 5%",
+   "body": "عائد السندات 10 سنين أغلق أمس 5.05%، ونفط WTI حوالي 87.8 دولار",
+   "impact": "عوائد فوق 5% ممكن تضغط على تقييمات التقنية، خصوصاً لو كمّلت تطلع"
+  },
+  {
+   "tag": "الرقائق",
+   "tone": "down",
+   "head": "مارفل توقعاتها أضعف",
+   "body": "تقارير تقول توقعات مارفل للربع الجاي جت أضعف من المتوقع، بعد صعود قوي في أسهم الرقائق",
+   "impact": "ممكن يضغط على أسهم الرقائق اليوم، وبعد الصعود القوي جني الأرباح غالباً أسرع"
+  },
+  {
+   "tag": "ADP",
+   "tone": "event",
+   "head": "وظائف ADP الساعة 4:15 م",
+   "body": "بيانات وظائف القطاع الخاص لشهر نوفمبر، قبل تقرير الوظائف الرسمي يوم الجمعة",
+   "impact": "رقم قوي ممكن يرفع العوائد أكثر ويضغط على ناسداك، ورقم ضعيف ممكن يخفف الضغط"
+  },
+  {
+   "tag": "الكبار",
+   "tone": "up",
+   "head": "قوقل وتسلا وميتا قادوا أمس",
+   "body": "قوقل 300 (+1.6%)، وتسلا 424.5 (+2.6%)، وميتا 648 (+2.3%)، ومايكروسوفت 475.5 (−2.4%)",
+   "impact": "السوق صاعد بقيادة أسماء محددة، ولو تعبت هالأسماء المؤشر ممكن يتراجع"
+  },
+  {
+   "tag": "خريطة اليوم",
+   "tone": "neutral",
+   "head": "بيانات القاما متوقفة، والمحور سعري",
+   "body": "السعر عند قمم نوفمبر 7,415 لين 7,417، وتحته 7,372 ثم 7,350",
+   "impact": "ثبات فوق 7,417 بعد أول ساعة ممكن يكون اختراق، ورجوع تحت 7,372 ممكن يرجّعه لين 7,350"
+  }
+ ],
+ "sources": [
+  "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus",
+  "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/",
+  "https://upstox.com/news/market-news/us-stocks/cautious-sentiment-on-wall-street-dow-s-and-p-500-nasdaq-futures-hint-mixed-open-on-dec-2-check-us-stocks-to-watch/article-204349/",
+  "https://investrade.com/morning-preview-december-02-2026/",
+  "Yahoo ES=F 7421.25 / NQ=F 27424 / YM=F 51249 at 2026-12-02 12:58 UTC vs Tue settles 7415.25 / 27563.25 / 50980",
+  "Yahoo ^TNX 5.054 (Tue close), CL=F 87.82",
+  "Yahoo daily closes Tue 1 Dec vs Mon: GOOGL 299.98 (295.16), TSLA 424.46 (413.73), META 647.97 (633.47), MSFT 475.46 (487.20)",
+  "team/out/market/2026-12-02.md"
+ ]
+}
