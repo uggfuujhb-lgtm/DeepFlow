@@ -1,0 +1,59 @@
+{
+ "title": "أهم أخبار اليوم",
+ "date": "الخميس 3 ديسمبر 2026 · قبل الافتتاح",
+ "items": [
+  {
+   "tag": "الفيوتشر",
+   "tone": "down",
+   "head": "الفيوتشر نازل حوالي 1.1%",
+   "body": "إس آند بي نازل حوالي 1.2% (7,329)، وناسداك نازل حوالي 1.1%، وداو نازل حوالي 1.1%، مقارنة بتسوية أمس",
+   "impact": "ممكن يفتح تحت قاع أمس 7,381 بوضوح، والحركة في يوم أخبار ممكن تكون سريعة بالاتجاهين"
+  },
+  {
+   "tag": "الفايدة",
+   "tone": "down",
+   "head": "قلق رفع الفايدة الأسبوع الجاي",
+   "body": "اجتماع الفيدرالي 9 ديسمبر، وعائد 10 سنين أغلق أمس 5.08%",
+   "impact": "توقعات رفع الفايدة ممكن تضغط على أسهم النمو والتقنية أكثر من غيرها"
+  },
+  {
+   "tag": "إنفيديا",
+   "tone": "down",
+   "head": "رئيس إنفيديا يشهد في مجلس الشيوخ اليوم",
+   "body": "أسئلة عن صادرات الرقائق للصين، وإنفيديا أغلقت أمس 151.7 (نزلت 3.2%) ونازلة قبل الافتتاح",
+   "impact": "أي تصريح عن الصادرات ممكن يحرّك إنفيديا والرقائق كلها بقوة وقت الشهادة"
+  },
+  {
+   "tag": "Salesforce",
+   "tone": "down",
+   "head": "توقعات سيلزفورس أضعف",
+   "body": "توقعات الشركة جت أضعف، وسهمها نازل بعد الإغلاق حسب التقارير",
+   "impact": "ممكن يضغط على أسهم البرمجيات والسحابة اليوم"
+  },
+  {
+   "tag": "البيانات",
+   "tone": "event",
+   "head": "إعانة البطالة 4:30 م وISM 6:00 م",
+   "body": "ISM للخدمات داخل الساعة الأولى، وتقرير الوظائف بكرة الجمعة",
+   "impact": "أرقام قوية ممكن ترفع العوائد وقلق الفايدة، وأرقام ضعيفة ممكن تخفف الضغط"
+  },
+  {
+   "tag": "خريطة اليوم",
+   "tone": "neutral",
+   "head": "بيانات القاما متوقفة، والمحور 7,350",
+   "body": "الافتتاح المتوقع حوالي 7,310 لين 7,335، وتحته 7,305 ثم 7,297، وفوقه 7,350 ثم 7,381",
+   "impact": "ثبات تحت 7,350 بعد أول ساعة ممكن يكمّل لين 7,305، ورجوع فوقه ممكن يرتد لين 7,381"
+  }
+ ],
+ "sources": [
+  "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+  "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+  "https://in.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5736567",
+  "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
+  "https://in.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5735991",
+  "Yahoo ES=F 7328.5 / NQ=F 27107.5 / YM=F 50786 at 2026-12-03 13:03 UTC vs Wed settles 7414.75 / 27415 / 51331",
+  "Yahoo daily: NVDA 151.72 (prev 156.67), ^TNX 5.076",
+  "team/out/market/2026-12-03.md"
+ ]
+}
